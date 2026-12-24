@@ -1,0 +1,29 @@
+{
+ "sfx": [
+  "pick1",
+  "pick2",
+  "pick3",
+  "fly1",
+  "fly2",
+  "fly3",
+  "peck1",
+  "peck2",
+  "peck3",
+  "leave1",
+  "leave2",
+  "combo1",
+  "bad1",
+  "bad2",
+  "undo1",
+  "undo2",
+  "hint",
+  "win",
+  "lose",
+  "star",
+  "tap1",
+  "tap2",
+  "open"
+ ],
+ "music": "music",
+ "music_s": 140.76
+}
